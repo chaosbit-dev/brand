@@ -103,6 +103,7 @@ after the repo, except `.github`, whose preview is `dot-github.svg`.
 | comlink | Envelope broadcasting, with a check seal |
 | obsidian-git-mcp | Obsidian shard with a git branch through it |
 | homeassistant-mcp | House with a lit bulb and a thermostat dial |
+| ledger-mcp | Open ledger with claim rows and owner chips, under a padlock (read-only) |
 | brand | Pen nib drawing a stroke beside colour swatches |
 | chaosbit.dev | Page of writing with an RSS badge |
 | .github (`dot-github.svg`) | Shield with a check, linked to four repo nodes |
