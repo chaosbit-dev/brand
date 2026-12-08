@@ -58,6 +58,7 @@ One SVG avatar per GitHub App. The SVGs are the source; PNGs are generated and n
 | chaosbit-vault-reader | Jedi holocron under a lens (reads holocron) | `#60A5FA` blue |
 | chaosbit-billing | Specimen `$0.00` receipt with a coin (simulated vendor paperwork) | `#4ADE80` money green |
 | sentinel-registry-reader | Watchtower with a searchlight and padlock shield | `#EF4444` red |
+| chaosbit-ci-reader | Warning triangle under a lens (reads CI warning annotations; Sentinel family, its only consumer is sentinel's ci-warnings collector) | `#FBBF24` warning amber |
 | wbo-studios-claude | d20 with `</>` on its front face (Claude, WBO's game-dev helper) | `#E0312B` WBO red |
 
 ### Adding an App
